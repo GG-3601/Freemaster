@@ -1,0 +1,5 @@
+../Core/Src/freemaster/freemaster_scope.c:62:12:FMSTR_InitScope	1
+../Core/Src/freemaster/freemaster_scope.c:79:17:_FMSTR_SetScope_CFGMEM	2
+../Core/Src/freemaster/freemaster_scope.c:108:17:_FMSTR_SetScope_CFGVAR	7
+../Core/Src/freemaster/freemaster_scope.c:169:12:FMSTR_SetScope	8
+../Core/Src/freemaster/freemaster_scope.c:260:12:FMSTR_ReadScope	5

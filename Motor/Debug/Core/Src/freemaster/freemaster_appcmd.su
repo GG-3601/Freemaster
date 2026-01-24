@@ -1,0 +1,5 @@
+../Core/Src/freemaster/freemaster_appcmd.c:493:6:FMSTR_AppCmdAck	16	static
+../Core/Src/freemaster/freemaster_appcmd.c:498:6:FMSTR_AppCmdSetResponseData	16	static
+../Core/Src/freemaster/freemaster_appcmd.c:504:19:FMSTR_GetAppCmd	4	static
+../Core/Src/freemaster/freemaster_appcmd.c:509:20:FMSTR_GetAppCmdData	16	static
+../Core/Src/freemaster/freemaster_appcmd.c:515:12:FMSTR_RegisterAppCmdCall	16	static

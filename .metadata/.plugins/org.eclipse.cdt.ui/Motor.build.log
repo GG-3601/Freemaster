@@ -1,0 +1,10 @@
+02:28:51 **** Incremental Build of configuration Debug for project Motor ****
+make -j12 all 
+arm-none-eabi-size  Motor.elf 
+   text	   data	    bss	    dec	    hex	filename
+  27048	    104	   3328	  30480	   7710	Motor.elf
+Finished building: default.size.stdout
+ 
+
+02:28:51 Build Finished. 0 errors, 0 warnings. (took 191ms)
+

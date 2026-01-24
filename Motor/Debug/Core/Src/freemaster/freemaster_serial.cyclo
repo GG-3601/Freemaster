@@ -1,0 +1,8 @@
+../Core/Src/freemaster/freemaster_serial.c:175:6:FMSTR_ProcessSerial	8
+../Core/Src/freemaster/freemaster_serial.c:275:13:_FMSTR_Listen	1
+../Core/Src/freemaster/freemaster_serial.c:316:13:_FMSTR_SendError	1
+../Core/Src/freemaster/freemaster_serial.c:338:13:_FMSTR_SerialSendResponse	5
+../Core/Src/freemaster/freemaster_serial.c:428:19:_FMSTR_Tx	4
+../Core/Src/freemaster/freemaster_serial.c:468:19:_FMSTR_Rx	11
+../Core/Src/freemaster/freemaster_serial.c:607:19:_FMSTR_SerialInit	11
+../Core/Src/freemaster/freemaster_serial.c:674:13:_FMSTR_SerialPoll	2

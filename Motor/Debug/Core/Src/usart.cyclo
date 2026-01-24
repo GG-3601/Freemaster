@@ -1,0 +1,16 @@
+../Core/Src/usart.c:48:6:MX_USART1_UART_Init	2
+../Core/Src/usart.c:76:6:HAL_UART_MspInit	2
+../Core/Src/usart.c:111:6:HAL_UART_MspDeInit	2
+../Core/Src/usart.c:136:12:Usart_If_Init	2
+../Core/Src/usart.c:151:6:Usart_If_TxData	1
+../Core/Src/usart.c:157:12:Usart_If_RxData	2
+../Core/Src/usart.c:172:12:Usart_If_IsTxRegEmpty	1
+../Core/Src/usart.c:178:12:Usart_If_IsRxRegFull	1
+../Core/Src/usart.c:186:7:Usart_If_EnableTransmit	1
+../Core/Src/usart.c:191:6:Usart_If_EnableReceive	1
+../Core/Src/usart.c:196:6:Usart_If_EnableTransmitInterrupt	1
+../Core/Src/usart.c:201:6:Usart_If_EnableTransmitCompleteInterrupt	1
+../Core/Src/usart.c:206:6:Usart_If_EnableReceiveInterrupt	1
+../Core/Src/usart.c:211:12:Usart_If_IsTransmitterActive	1
+../Core/Src/usart.c:216:6:Usart_If_Flush	1
+../Core/Src/usart.c:221:6:Usart_If_Poll	1

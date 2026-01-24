@@ -1,0 +1,2 @@
+../Core/Src/freemaster/freemaster_tsa.c:568:12:FMSTR_SetUpTsaBuff	16	static
+../Core/Src/freemaster/freemaster_tsa.c:575:12:FMSTR_TsaAddVar	24	static
